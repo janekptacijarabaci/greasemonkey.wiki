@@ -1,0 +1,30 @@
+# History
+
+_3.9.3.1 (2017-02-22):_
+* Added support for Add-ons Button
+
+_3.9.3 (2017-02-18):_
+* API: Added support for GM_notification (#1194)
+* Loading: HTTP Auth - can't install userscript (#1717, #2430)
+* The context menu: "View User Script Source" - detection of the separator (#1914, #1979)
+* Loading: Added support for CORS/CSP override (#2046)
+* The list of the userscripts - added support sorting by namespace (#2306, #2334)
+* Loading: Improve handling of script install failures (#2390, #2415)
+* Loading: If Greasemonkey is disabled, some scripts works (#2416, #2417)
+* Scratchpad: Deleting other menu items (#2419)
+* API: GM_xmlhttpRequest - ftp, invalid url, network error (#2423)
+* API: GM_registerMenuCommand - errors vs. invalid link (#2434)
+* API: GM_getResourceURL - no resource with name (#2434)
+* Update: Error updating - display an error message (#2441, #2442)
+* API: GM_listValues - removing old code (#2454)
+* General: Added support for Pale Moon (27.x) (#2456)
+* API: GM_xmlhttpRequest - responseHeaders (etc.) at readyState 2 (#2460, #2461)
+* Loading: Added support for "jar:file://" (e.g. zipped Java docs) (#2227, #2477)
+* API: The sequential focus order when closing tabs opened by GM_openInTab - a partial fix (#2269)
+* API: GM_xmlhttpRequest connection doesn't abort when the tab is closed - a partial fix (#2385)
+* API: Added support for GM_info.script\[author/homepage/lastUpdated\] (some synchronize with Tampermonkey)
+* Style clean up, removing old code (the unification code) (e.g. #2455)
+* Style clean up:
+* Loading: MatchPattern - better display errors (#2480)
+* From: `Cc["@mozilla.org/..mm` To: `Services.mm/ppmm/cpmm`
+* From: `"__defineGetter__"/"__defineSetter__"` To: `Object.defineProperty()`
