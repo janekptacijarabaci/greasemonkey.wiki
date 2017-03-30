@@ -11,7 +11,7 @@ _3.12.1beta1 (2017-03-30):_
 * API: Added proper support for "about:blank" and "@run-at document-start" ([#1849#issuecomment-107177049](https://github.com/greasemonkey/greasemonkey/issues/1849#issuecomment-107177049))
 * Loading: If Greasemonkey is disabled, some scripts works (follow up) ([#2416](https://github.com/greasemonkey/greasemonkey/issues/2416), [#2417](https://github.com/greasemonkey/greasemonkey/pull/2417))
 * API: XMLHttpRequest - Fixed bug with the "anonymous" mode ([#2330](https://github.com/greasemonkey/greasemonkey/pull/2330)), ([PaleMoon#968](https://github.com/MoonchildProductions/Pale-Moon/pull/968))
-* General: Updating scripts/Stats - Detecting the private mode (pushed to upstream - not yet)
+* General: Updating scripts / Stats - Detecting the private mode (pushed to upstream - not yet)
 * GUI: The install window - If the button "Install" is pressed too soon, throws an errors (pushed to upstream - not yet)
 * GUI: The fix update icon in the AOM (after a change in the editor) (pushed to upstream - not yet)
 * API/GUI: A needed fix for script update (if contains userMatches) ([#1849#issuecomment-289063866](https://github.com/greasemonkey/greasemonkey/pull/2455#issuecomment-289063866))
