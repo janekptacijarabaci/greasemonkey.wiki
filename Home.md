@@ -1,5 +1,9 @@
 # History
 
+_3.12.1beta3 (2017-04-07):_
+* General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
+* Style clean up
+
 _3.12.1beta2 (2017-04-06):_
 * GUI: The install window - If the button "Install" is pressed too soon, throws an errors (improvements)
 * General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
