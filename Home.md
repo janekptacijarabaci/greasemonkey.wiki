@@ -1,5 +1,11 @@
 # History
 
+_3.12.1beta4 (2017-04-11):_
+* General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
+* General: Increase the minimum version require of Pale Moon - 27.1 ([PaleMoon#773](https://github.com/MoonchildProductions/Pale-Moon/issues/773))
+* General: [use strict] If Cc / Ci / Cu / Cr != undefined, set variables
+* Fix typos, Style clean up
+
 _3.12.1beta3 (2017-04-07):_
 * General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
 * Style clean up
