@@ -1,18 +1,23 @@
 # History
 
+_3.12.1beta5 (2017-04-12):_
+* API: GM_util.compareVersion - added support also the build ID
+* General: Installing scripts - Pale Moon 27.3.0a1+ - cache turned off ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407), [PaleMoon#1002](https://github.com/MoonchildProductions/Pale-Moon/pull/1002))
+* Fix typo
+
 _3.12.1beta4 (2017-04-11):_
-* General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
+* General: Loading web page (*.user.js) (follow up) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407), [PaleMoon#1002](https://github.com/MoonchildProductions/Pale-Moon/pull/1002))
 * General: Increase the minimum version require of Pale Moon - 27.1 ([PaleMoon#773](https://github.com/MoonchildProductions/Pale-Moon/issues/773))
 * General: [use strict] If Cc / Ci / Cu / Cr != undefined, set variables
 * Fix typos, style clean up
 
 _3.12.1beta3 (2017-04-07):_
-* General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
+* General: Loading web page (*.user.js) (follow up) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407), [PaleMoon#1002](https://github.com/MoonchildProductions/Pale-Moon/pull/1002))
 * Style clean up
 
 _3.12.1beta2 (2017-04-06):_
 * GUI: The install window - If the button "Install" is pressed too soon, throws an errors (improvements)
-* General: Infinite loading web page (*.user.js, e.g. MIME type: text/html) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407))
+* General: Loading web page (*.user.js) (improvements) ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407), [PaleMoon#1002](https://github.com/MoonchildProductions/Pale-Moon/pull/1002))
 * Style clean up
 
 _3.12.1beta1 (2017-03-30):_
