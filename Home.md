@@ -1,5 +1,14 @@
 # History
 
+_3.12.1beta6 (2017-04-20):_
+* General: Better delete temporary directories
+* Loading: HTTP Auth - can't install userscript (follow up) ([#1717](https://github.com/greasemonkey/greasemonkey/issues/1717), [#2430](https://github.com/greasemonkey/greasemonkey/pull/2430))
+* GUI: (Also) Options window too large ([#2191](https://github.com/greasemonkey/greasemonkey/issues/2191))
+* GUI: Disabled scripts are checked for automatic updates (opt-in) ([#1840](https://github.com/greasemonkey/greasemonkey/issues/1840))
+* GUI: Properly update the AOM (pushed to upstream - not yet)
+* GUI: A fix update icon in the AOM (after a change in the editor) (follow up)
+* Fix typos, style clean up
+
 _3.12.1beta5 (2017-04-12):_
 * API: GM_util.compareVersion - added support also the build ID
 * General: Installing scripts - Pale Moon 27.3.0a1+ - cache turned off ([#2407](https://github.com/greasemonkey/greasemonkey/pull/2407), [PaleMoon#1002](https://github.com/MoonchildProductions/Pale-Moon/pull/1002))
