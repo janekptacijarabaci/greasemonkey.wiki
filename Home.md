@@ -7,7 +7,6 @@ _3.12.1beta7 (2017-04-26):_
 * API: Added support for GM_setClipboard(data, {object}) (some synchronize with Tampermonkey)
 * API: Added an ability to catch errors in the code (GM_getResourceText / GM_getResourceURL / GM_setClipboard / GM_setValue)
 * API: GM_openInTab - added support for null value in second parameter
-* API: An ability to catch errors (improvements)
 * Style clean up
 
 _3.12.1beta6 (2017-04-20):_
