@@ -1,5 +1,12 @@
 # History
 
+_3.12.1beta8 (2017-05-04):_
+* GUI: Updating a script resets its automatic update configuration ([#2499](https://github.com/greasemonkey/greasemonkey/issues/2499), [#2501](https://github.com/greasemonkey/greasemonkey/pull/2501))
+* GUI: Options - Fix enable / disable Sync
+General: Disabled this configuration: MacOS, e10s, "security.sandbox.content.level" > 1 ([#2485](https://github.com/greasemonkey/greasemonkey/issues/2485))
+* GUI: Use middle-click, ctrl+right-click or shift+right-click in GM menu ([#1706](https://github.com/greasemonkey/greasemonkey/pull/1706), [#2504](https://github.com/greasemonkey/greasemonkey/issues/2504))
+* Style clean up (many changes)
+
 _3.12.1beta7 (2017-04-26):_
 * API: Added support for GM_info.scriptHandler (some synchronize with Tampermonkey) ([#2495](https://github.com/greasemonkey/greasemonkey/pull/2495))
 * API: Upgrade parseMetaLine.js from PEG.js 0.10.0
@@ -48,7 +55,7 @@ _3.12.1beta1 (2017-03-30):_
 * GUI: Script Preferences / Options - Added display count of rows and better scrolling
 * API: Added proper support for "about:blank" and "@run-at document-start" ([#1849#issuecomment-107177049](https://github.com/greasemonkey/greasemonkey/issues/1849#issuecomment-107177049))
 * Loading: If Greasemonkey is disabled, some scripts works (follow up) ([#2416](https://github.com/greasemonkey/greasemonkey/issues/2416), [#2417](https://github.com/greasemonkey/greasemonkey/pull/2417))
-* API: XMLHttpRequest - Fixed bug with the "anonymous" mode ([#2330](https://github.com/greasemonkey/greasemonkey/pull/2330)), ([PaleMoon#968](https://github.com/MoonchildProductions/Pale-Moon/pull/968))
+* API: XMLHttpRequest - Fix bug with the "anonymous" mode ([#2330](https://github.com/greasemonkey/greasemonkey/pull/2330)), ([PaleMoon#968](https://github.com/MoonchildProductions/Pale-Moon/pull/968))
 * General: Updating scripts / Stats - Detecting the private mode (pushed to upstream - not yet)
 * GUI: The install window - If the button "Install" is pressed too soon, throws an errors (pushed to upstream - not yet)
 * GUI: The fix update icon in the AOM (after a change in the editor) (pushed to upstream - not yet)
